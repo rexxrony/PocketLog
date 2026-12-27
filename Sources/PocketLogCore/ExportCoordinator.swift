@@ -219,10 +219,15 @@ public enum ClipDiscovery {
         public let relativeSubpath: String?
     }
 
-    public static func collectVideoFiles(from urls: [URL]) -> [DiscoveredFile] {
+    public static func collectVideoFiles(from urls: [URL], recursive: Bool = false) -> [DiscoveredFile] {
         let fm = FileManager.default
         var results: [DiscoveredFile] = []
         var seenPaths = Set<String>()
+
+        var enumOptions: FileManager.DirectoryEnumerationOptions = [.skipsHiddenFiles, .skipsPackageDescendants]
+        if !recursive {
+            enumOptions.insert(.skipsSubdirectoryDescendants)
+        }
 
         for inputURL in urls {
             var isDir: ObjCBool = false
@@ -233,7 +238,7 @@ public enum ClipDiscovery {
                 guard let enumerator = fm.enumerator(
                     at: inputURL,
                     includingPropertiesForKeys: [.isRegularFileKey, .isSymbolicLinkKey, .fileSizeKey, .contentModificationDateKey],
-                    options: [.skipsHiddenFiles, .skipsPackageDescendants, .skipsSubdirectoryDescendants]
+                    options: enumOptions
                 ) else { continue }
 
                 var countForRoot = 0

@@ -643,5 +643,9 @@ struct SecurityTests {
 
         let discovered = ClipDiscovery.collectVideoFiles(from: [root])
         #expect(discovered.map { $0.url.lastPathComponent } == ["top.mp4"])
+
+        // Camera DCIM scanning passes `recursive: true` to discover clips in subfolders (e.g. DCIM/DJI_001/)
+        let recursiveDiscovered = ClipDiscovery.collectVideoFiles(from: [root], recursive: true)
+        #expect(Set(recursiveDiscovered.map { $0.url.lastPathComponent }) == Set(["top.mp4", "nested.mp4"]))
     }
 }

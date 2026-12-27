@@ -126,7 +126,7 @@ final class CameraVolumeMonitor {
 
             guard looksLikeCamera else { return nil }
             let scanRoot = fm.fileExists(atPath: dcimURL.path) ? dcimURL : volumeURL
-            let discovered = ClipDiscovery.collectVideoFiles(from: [scanRoot])
+            let discovered = ClipDiscovery.collectVideoFiles(from: [scanRoot], recursive: true)
             guard !discovered.isEmpty else { return nil }
 
             let totalBytes = discovered.reduce(Int64(0)) { $0 + $1.fileSizeBytes }

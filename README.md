@@ -16,11 +16,7 @@
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/pocketlog-features-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/pocketlog-features-light.png" />
-  <img src="docs/screenshots/pocketlog-features-dark.png" width="100%" alt="PocketLog — Auto Detection, Live Preview, AI Auto & Export" />
-</picture>
+<img src="docs/screenshots/pocketlog-features-dark.png" width="100%" alt="PocketLog — Auto Detection, Live Preview, AI Auto & Export" />
 
 </div>
 
@@ -36,29 +32,6 @@
 - **Already-Exported Tagging** — Tags exported videos automatically so re-imported exports are recognized, badged (**Graded D-Log** / **Graded D-Log 2**), sorted to the bottom, and listed under **Exported**.
 - **Camera Import & Safe Eject** — Detects plugged-in cameras/SD cards with instant thumbnails, `⌘`-click selection, and safe **Eject**.
 - **Adaptive Dark & Light UI** — Minimal dark (`#060606`) and light (`#f2f1ee`) theme that automatically follows macOS appearance, with Undo/Redo and Force Touch haptics.
-
----
-
-## Screenshots
-
-<table>
-  <tr>
-    <th align="center">Queue, Preview &amp; AI Auto (Dark)</th>
-    <th align="center">Queue, Preview &amp; AI Auto (Light)</th>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/pocketlog-features-dark.png" alt="PocketLog Dark Mode with Clips and AI Auto" /></td>
-    <td><img src="docs/screenshots/pocketlog-features-light.png" alt="PocketLog Light Mode with Clips and AI Auto" /></td>
-  </tr>
-  <tr>
-    <th align="center">Camera Detection &amp; Safe Eject</th>
-    <th align="center">Custom DMG Installer</th>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/pocketlog-camera.png" alt="PocketLog Connected Camera" /></td>
-    <td><img src="docs/screenshots/pocketlog-dmg.png" alt="PocketLog DMG Installer" /></td>
-  </tr>
-</table>
 
 ---
 

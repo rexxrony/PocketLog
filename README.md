@@ -17,9 +17,9 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/pocketlog-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/pocketlog-light.png" />
-  <img src="docs/screenshots/pocketlog-dark.png" width="100%" alt="PocketLog Main Window" />
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/pocketlog-features-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/pocketlog-features-light.png" />
+  <img src="docs/screenshots/pocketlog-features-dark.png" width="100%" alt="PocketLog — Auto Detection, Live Preview, AI Auto & Export" />
 </picture>
 
 </div>
@@ -31,7 +31,7 @@
 - **Automatic D-Log / D-Log 2 Detection** — Reads exact camera metadata and color tags to separate D-Log and D-Log 2 clips automatically, with one-click manual override.
 - **GPU-Accelerated Exports** — Uses Apple Silicon Metal 3D tetrahedral LUT interpolation + VideoToolbox hardware encoding to convert 4K 10-bit footage far faster than CPU encoding.
 - **Full-Quality Output** — Preserves original resolution, frame rate, color tags, and stream-copied audio. Outputs **ProRes 422 HQ** (default), **ProRes 422**, or opt-in **HEVC 10-bit**. Original files are never modified.
-- **Built-In LUTs & Lighting** — Ships ready to use with encrypted `.cube` LUT packs, live LUT preview, split compare, exposure/lighting sliders, and on-device **AI Auto** balancing (individually per clip when using *Apply to All*).
+- **Built-In LUTs & AI Auto Lighting** — Ships ready to use with encrypted `.cube` LUT packs, live LUT preview, split compare, exposure/lighting sliders, and on-device **AI Auto** balancing (individually per clip when using *Apply to All*).
 - **Smart Export & Queue Control** — Export selected clips only (or all when none are selected), delete selected clips with a toolbar badge counter, rename files automatically (`DLOG` / `DLOG2`), and export to a **Folder** or **ZIP** archive.
 - **Already-Exported Tagging** — Tags exported videos automatically so re-imported exports are recognized, badged (**Graded D-Log** / **Graded D-Log 2**), sorted to the bottom, and listed under **Exported**.
 - **Camera Import & Safe Eject** — Detects plugged-in cameras/SD cards with instant thumbnails, `⌘`-click selection, and safe **Eject**.
@@ -43,16 +43,16 @@
 
 <table>
   <tr>
-    <th align="center">Dark Mode</th>
-    <th align="center">Light Mode</th>
+    <th align="center">Queue, Preview &amp; AI Auto (Dark)</th>
+    <th align="center">Queue, Preview &amp; AI Auto (Light)</th>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/pocketlog-dark.png" alt="PocketLog Dark Mode" /></td>
-    <td><img src="docs/screenshots/pocketlog-light.png" alt="PocketLog Light Mode" /></td>
+    <td><img src="docs/screenshots/pocketlog-features-dark.png" alt="PocketLog Dark Mode with Clips and AI Auto" /></td>
+    <td><img src="docs/screenshots/pocketlog-features-light.png" alt="PocketLog Light Mode with Clips and AI Auto" /></td>
   </tr>
   <tr>
     <th align="center">Camera Detection &amp; Safe Eject</th>
-    <th align="center">DMG Installer</th>
+    <th align="center">Custom DMG Installer</th>
   </tr>
   <tr>
     <td><img src="docs/screenshots/pocketlog-camera.png" alt="PocketLog Connected Camera" /></td>

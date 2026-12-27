@@ -1,0 +1,14 @@
+# Build & packaging outputs
+.build/
+.swiftpm/
+dist/
+*.dmg
+*.zip
+*.app
+
+# Bundled large CLI binaries (included inside the pre-built .dmg release)
+Resources/bin/
+
+# macOS metadata
+.DS_Store
+._*
